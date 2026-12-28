@@ -1,0 +1,6 @@
+{
+  "name": "Kala Studio",
+  "description": "Text-to-Photo & Text-to-Video AI studio with 44+ models from leading providers, online API key support, and offline mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
